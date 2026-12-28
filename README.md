@@ -29,7 +29,7 @@ Some of my projects:
 - 🔤 [TypeDot](https://github.com/AnonAmit/TypeDot) - AI Android keyboard for English, Hindi and Hinglish — type offline, rewrite with AI ⭐1
 - 🚫 [NothingScroll](https://github.com/AnonAmit/NothingScroll) - Blocks YouTube Shorts and Instagram Reels doomscrolling ⭐2
 - 🎙️ [MicRoute](https://github.com/AnonAmit/MicRoute) - Pick your phone or Bluetooth mic while game audio stays in wired USB-C headphones — no root, via Shizuku
-- 🫧 [DroidFlow](https://github.com/AnonAmit/DroidFlow) - Floating-ball voice assistant that works across apps
+- 🫧 [DroidFlow](https://github.com/AnonAmit/DroidFlow) - [in Progress ] Floating-ball voice assistant that works across apps
 - 📸 [TempShot](https://github.com/AnonAmit/TempShot) - Temporary screenshots that clean themselves up
 
 **Windows & desktop**
