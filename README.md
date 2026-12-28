@@ -14,6 +14,9 @@
 
 I build Android apps and AI tools in public from India 🇮🇳 — small, sharp utilities that solve real daily problems: keyboards that write in Hinglish, a jar for good moments, a mic router for gamers.
 
+> "You can study something for years but someone who's lived it for months can still beat you when it's real."
+> — **AnonAmit**
+
 - 🔭 Currently building **FocusDot** — a floating Today list for ADHD brains (private, launching soon)
 - 🌱 Obsessing over on-device AI, Liquid Glass UI and agent workflows
 - 🤝 Contributor to [REA (Reverse Engineer Anything)](https://github.com/morluto/rea) and OpenClaw
@@ -98,7 +101,6 @@ Some of my projects:
 
 <div align="center">
 
-*"You can study something for years but someone who's lived it for months can still beat you when it's real."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
 
